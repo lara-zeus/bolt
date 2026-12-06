@@ -62,7 +62,6 @@ _💖 if you think this has potential, star ⭐️ the project to let me know :)
 ## Quick start
 
 [![starter-kit](https://larazeus.com/images/starter-kit-mini.webp?v=2)](https://github.com/lara-zeus/zeus)
-[![artemis](https://larazeus.com/images/artemis-mini.webp?v=2)](https://github.com/lara-zeus/artemis)
 
 ## Changelog
 
