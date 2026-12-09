@@ -2,6 +2,15 @@
 
 All notable changes to `Bolt` will be documented in this file
 
+## v5.2.2 - 2026-12-09
+
+### What's Changed
+
+* Bump stefanzweifel/changelog-updater-action from 1.12.0 to 1.13.3 by @dependabot[bot] in https://github.com/lara-zeus/bolt/pull/476
+* chore: remove artemis mentions by @atmonshi in https://github.com/lara-zeus/bolt/pull/477
+
+**Full Changelog**: https://github.com/lara-zeus/bolt/compare/v5.2.1...v5.2.2
+
 ## v5.0.9 - 2026-11-12
 
 ### What's Changed
@@ -275,6 +284,7 @@ this the change:
 
 
 
+
 ```
 **Full Changelog**: https://github.com/lara-zeus/bolt/compare/v3.0.84...v3.0.85
 
@@ -472,6 +482,7 @@ if you need to change this to use another model, add the following in your confi
     //...
     'User' => AnotherUserModel::class,
 ],
+
 
 
 
@@ -1126,7 +1137,6 @@ and you can remove the fork for `alperenersoy/filament-export`
 ### New Contributors
 - @jvkassi made their first contribution in https://github.com/lara-zeus/bolt/pull/73
 **Full Changelog**: https://github.com/lara-zeus/bolt/compare/1.1.0...1.1.1
-
 ## 1.1.0 - 2023-06-24
 
 ### What's Changed
