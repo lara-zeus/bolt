@@ -2,8 +2,8 @@
 
 return [
     'label' => 'التصنيف',
-    'plural_label' => 'التصنيفات',
-    'navigation_label' => 'التصنيفات',
+    'plural_label' => 'تصنيفات النماذج',
+    'navigation_label' => 'تصنيفات النماذج',
     'name' => 'الاسم',
     'slug' => 'الرابط',
     'ordering' => 'الترتيب',
