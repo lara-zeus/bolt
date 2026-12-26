@@ -1,8 +1,8 @@
 <?php
 
 return [
-    'label' => 'النماذج',
-    'plural_label' => 'النموذج',
+    'label' => 'النموذج',
+    'plural_label' => 'النماذج',
     'navigation_label' => 'النماذج',
 
     'form_id' => 'رقم النموذج',
@@ -108,8 +108,8 @@ return [
             'label' => 'مخفي التسمية',
         ],
         'collections' => [
-            'label' => 'اسم المجموعة',
-            'values' => 'قيم المجموعة',
+            'label' => 'اسم البيانات',
+            'values' => 'قيم البيانات',
             'value' => 'القيمة',
             'value_hint' => 'ما سيراه المستخدم',
             'key' => 'المفتاح',

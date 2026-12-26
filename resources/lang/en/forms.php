@@ -1,8 +1,8 @@
 <?php
 
 return [
-    'label' => 'Forms',
-    'plural_label' => 'Form',
+    'label' => 'Form',
+    'plural_label' => 'Forms',
     'navigation_label' => 'Forms',
 
     'form_id' => 'Form ID',
