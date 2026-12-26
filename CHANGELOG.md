@@ -2,6 +2,10 @@
 
 All notable changes to `Bolt` will be documented in this file
 
+## v5.2.5 - 2026-12-26
+
+**Full Changelog**: https://github.com/lara-zeus/bolt/compare/v5.2.4...v5.2.5
+
 ## v5.2.4 - 2026-12-26
 
 ### What's Changed
@@ -1160,7 +1164,6 @@ and you can remove the fork for `alperenersoy/filament-export`
 ## 1.1.0 - 2023-06-24
 ### What's Changed
 - Add Extensions by @atmonshi in https://github.com/lara-zeus/bolt/pull/71
-
 **Full Changelog**: https://github.com/lara-zeus/bolt/compare/1.0.2...1.1.0
 
 ## 1.0.2 - 2023-06-23
