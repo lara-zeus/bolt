@@ -2,11 +2,23 @@
 
 All notable changes to `Bolt` will be documented in this file
 
+## v5.2.3 - 2026-12-26
+
+### What's Changed
+
+* chore: switch dependabot-auto-merge to pull_request trigger by @atmonshi in https://github.com/lara-zeus/bolt/pull/480
+* Bump stefanzweifel/git-auto-commit-action from 7.2.1 to 7.3.1 by @dependabot\[bot\] in https://github.com/lara-zeus/bolt/pull/479
+* Bump stefanzweifel/changelog-updater-action from 1.13.3 to 1.13.4 by @dependabot\[bot\] in https://github.com/lara-zeus/bolt/pull/478
+* Bump shivammathur/setup-php from 2.40.0 to 2.41.0 by @dependabot\[bot\] in https://github.com/lara-zeus/bolt/pull/481
+* Fix form, collection, and category resource labels by @atmonshi in https://github.com/lara-zeus/bolt/pull/482
+
+**Full Changelog**: https://github.com/lara-zeus/bolt/compare/v5.2.2...v5.2.3
+
 ## v5.2.2 - 2026-12-09
 
 ### What's Changed
 
-* Bump stefanzweifel/changelog-updater-action from 1.12.0 to 1.13.3 by @dependabot[bot] in https://github.com/lara-zeus/bolt/pull/476
+* Bump stefanzweifel/changelog-updater-action from 1.12.0 to 1.13.3 by @dependabot\[bot\] in https://github.com/lara-zeus/bolt/pull/476
 * chore: remove artemis mentions by @atmonshi in https://github.com/lara-zeus/bolt/pull/477
 
 **Full Changelog**: https://github.com/lara-zeus/bolt/compare/v5.2.1...v5.2.2
@@ -15,7 +27,7 @@ All notable changes to `Bolt` will be documented in this file
 
 ### What's Changed
 
-* Bump stefanzweifel/git-auto-commit-action from 7.2.0 to 7.2.1 by @dependabot[bot] in https://github.com/lara-zeus/bolt/pull/467
+* Bump stefanzweifel/git-auto-commit-action from 7.2.0 to 7.2.1 by @dependabot\[bot\] in https://github.com/lara-zeus/bolt/pull/467
 * Fix form details rendered as escaped HTML by @Abdulmajeed-Jamaan in https://github.com/lara-zeus/bolt/pull/469
 
 **Full Changelog**: https://github.com/lara-zeus/bolt/compare/v5.0.8...v5.0.9
@@ -24,11 +36,11 @@ All notable changes to `Bolt` will be documented in this file
 
 ### What's Changed
 
-* Bump actions/checkout from 7.0.0 to 7.0.1 by @dependabot[bot] in https://github.com/lara-zeus/bolt/pull/456
-* Update pxlrbt/filament-excel requirement from ^3.6 to ^3.6 || ^4.0 by @dependabot[bot] in https://github.com/lara-zeus/bolt/pull/460
-* Update orchestra/testbench requirement from ^10.0 to ^11.0 by @dependabot[bot] in https://github.com/lara-zeus/bolt/pull/455
-* Bump shivammathur/setup-php from 2.37.2 to 2.40.0 by @dependabot[bot] in https://github.com/lara-zeus/bolt/pull/462
-* [5.x] Stop collection key auto-fill from overwriting user input by @Abdulmajeed-Jamaan in https://github.com/lara-zeus/bolt/pull/465
+* Bump actions/checkout from 7.0.0 to 7.0.1 by @dependabot\[bot\] in https://github.com/lara-zeus/bolt/pull/456
+* Update pxlrbt/filament-excel requirement from ^3.6 to ^3.6 || ^4.0 by @dependabot\[bot\] in https://github.com/lara-zeus/bolt/pull/460
+* Update orchestra/testbench requirement from ^10.0 to ^11.0 by @dependabot\[bot\] in https://github.com/lara-zeus/bolt/pull/455
+* Bump shivammathur/setup-php from 2.37.2 to 2.40.0 by @dependabot\[bot\] in https://github.com/lara-zeus/bolt/pull/462
+* \[5.x\] Stop collection key auto-fill from overwriting user input by @Abdulmajeed-Jamaan in https://github.com/lara-zeus/bolt/pull/465
 
 **Full Changelog**: https://github.com/lara-zeus/bolt/compare/v5.0.7...v5.0.8
 
@@ -37,9 +49,9 @@ All notable changes to `Bolt` will be documented in this file
 ### What's Changed
 
 * chore: improve Plumb scores by updating GH actions and policies by @atmonshi in https://github.com/lara-zeus/bolt/pull/450
-* Bump stefanzweifel/git-auto-commit-action from 5.2.0 to 7.2.0 by @dependabot[bot] in https://github.com/lara-zeus/bolt/pull/451
-* Bump ramsey/composer-install from 3.2.1 to 4.0.0 by @dependabot[bot] in https://github.com/lara-zeus/bolt/pull/452
-* Bump actions/checkout from 4.3.1 to 7.0.0 by @dependabot[bot] in https://github.com/lara-zeus/bolt/pull/453
+* Bump stefanzweifel/git-auto-commit-action from 5.2.0 to 7.2.0 by @dependabot\[bot\] in https://github.com/lara-zeus/bolt/pull/451
+* Bump ramsey/composer-install from 3.2.1 to 4.0.0 by @dependabot\[bot\] in https://github.com/lara-zeus/bolt/pull/452
+* Bump actions/checkout from 4.3.1 to 7.0.0 by @dependabot\[bot\] in https://github.com/lara-zeus/bolt/pull/453
 * cleaning up dist by @atmonshi in https://github.com/lara-zeus/bolt/pull/454
 
 **Full Changelog**: https://github.com/lara-zeus/bolt/compare/v5.0.6...v5.0.7
@@ -84,8 +96,8 @@ All notable changes to `Bolt` will be documented in this file
 ### What's Changed
 
 * Extract translations  by @atmonshi in https://github.com/lara-zeus/bolt/pull/439
-* Bump ramsey/composer-install from 3 to 4 by @dependabot[bot] in https://github.com/lara-zeus/bolt/pull/438
-* Bump dependabot/fetch-metadata from 2.5.0 to 3.1.0 by @dependabot[bot] in https://github.com/lara-zeus/bolt/pull/437
+* Bump ramsey/composer-install from 3 to 4 by @dependabot\[bot\] in https://github.com/lara-zeus/bolt/pull/438
+* Bump dependabot/fetch-metadata from 2.5.0 to 3.1.0 by @dependabot\[bot\] in https://github.com/lara-zeus/bolt/pull/437
 
 **Full Changelog**: https://github.com/lara-zeus/bolt/compare/v5.0.2...v5.0.3
 
@@ -119,7 +131,7 @@ All notable changes to `Bolt` will be documented in this file
 
 ### What's Changed
 
-* Bump dependabot/fetch-metadata from 2.4.0 to 2.5.0 by @dependabot[bot] in https://github.com/lara-zeus/bolt/pull/411
+* Bump dependabot/fetch-metadata from 2.4.0 to 2.5.0 by @dependabot\[bot\] in https://github.com/lara-zeus/bolt/pull/411
 * added localization support for a tooltip in `Concerns/Schema/Sections.php` by @mnaderian in https://github.com/lara-zeus/bolt/pull/410
 
 ### New Contributors
@@ -155,7 +167,7 @@ All notable changes to `Bolt` will be documented in this file
 * Fix order of field options validation by @Abdulmajeed-Jamaan in https://github.com/lara-zeus/bolt/pull/404
 * Feat: support enums as data source by @Abdulmajeed-Jamaan in https://github.com/lara-zeus/bolt/pull/399
 * improve UX adding the field name and section to the field options modal by @atmonshi in https://github.com/lara-zeus/bolt/pull/403
-* Bump actions/checkout from 5 to 6 by @dependabot[bot] in https://github.com/lara-zeus/bolt/pull/407
+* Bump actions/checkout from 5 to 6 by @dependabot\[bot\] in https://github.com/lara-zeus/bolt/pull/407
 
 **Full Changelog**: https://github.com/lara-zeus/bolt/compare/v4.0.5...v4.0.6
 
@@ -163,7 +175,7 @@ All notable changes to `Bolt` will be documented in this file
 
 ### What's Changed
 
-* Bump stefanzweifel/git-auto-commit-action from 6 to 7 by @dependabot[bot] in https://github.com/lara-zeus/bolt/pull/393
+* Bump stefanzweifel/git-auto-commit-action from 6 to 7 by @dependabot\[bot\] in https://github.com/lara-zeus/bolt/pull/393
 * fix: test case by @Abdulmajeed-Jamaan in https://github.com/lara-zeus/bolt/pull/398
 * fix: context handling in EditForm field actions by @Abdulmajeed-Jamaan in https://github.com/lara-zeus/bolt/pull/397
 * Update property types in Form and SetResponseStatus by @Abdulmajeed-Jamaan in https://github.com/lara-zeus/bolt/pull/400
@@ -459,7 +471,7 @@ this internal change, but if you're using custom designer, make sure to update t
 
 ### What's Changed
 
-* [Feat] : Implement caching mechanism for collection queries by @mohaphez in https://github.com/lara-zeus/bolt/pull/327
+* \[Feat\] : Implement caching mechanism for collection queries by @mohaphez in https://github.com/lara-zeus/bolt/pull/327
 
 **Full Changelog**: https://github.com/lara-zeus/bolt/compare/v3.0.65...v3.0.66
 
@@ -580,7 +592,7 @@ if you need to change this to use another model, add the following in your confi
 
 ### What's Changed
 
-* [Feature] Filament Modal Form Component by @mohaphez in https://github.com/lara-zeus/bolt/pull/311
+* \[Feature\] Filament Modal Form Component by @mohaphez in https://github.com/lara-zeus/bolt/pull/311
 
 **Full Changelog**: https://github.com/lara-zeus/bolt/compare/v3.0.58...v3.0.59
 
@@ -742,7 +754,7 @@ if you need to change this to use another model, add the following in your confi
 
 ### What's Changed
 
-* [Bugfix/select options] Resolve HasOptions Merge Issue and Documentation Update by @mohaphez in https://github.com/lara-zeus/bolt/pull/285
+* \[Bugfix/select options\] Resolve HasOptions Merge Issue and Documentation Update by @mohaphez in https://github.com/lara-zeus/bolt/pull/285
 
 **Full Changelog**: https://github.com/lara-zeus/bolt/compare/v3.0.38...v3.0.39
 
@@ -759,7 +771,7 @@ if you need to change this to use another model, add the following in your confi
 
 ### What's Changed
 
-* [Feature] Add getQuery Method by @mohaphez in https://github.com/lara-zeus/bolt/pull/277
+* \[Feature\] Add getQuery Method by @mohaphez in https://github.com/lara-zeus/bolt/pull/277
 
 **Full Changelog**: https://github.com/lara-zeus/bolt/compare/v3.0.36...v3.0.37
 
@@ -768,7 +780,7 @@ if you need to change this to use another model, add the following in your confi
 ### What's Changed
 
 * Bump aglipanci/laravel-pint-action from 2.3.1 to 2.4 by @dependabot in https://github.com/lara-zeus/bolt/pull/273
-* [Feature] Configuration Enhancement: Enable customization of the collectors paths for fields and datasources by @mohaphez in https://github.com/lara-zeus/bolt/pull/275
+* \[Feature\] Configuration Enhancement: Enable customization of the collectors paths for fields and datasources by @mohaphez in https://github.com/lara-zeus/bolt/pull/275
 
 ### New Contributors
 
@@ -1138,7 +1150,6 @@ and you can remove the fork for `alperenersoy/filament-export`
 - @jvkassi made their first contribution in https://github.com/lara-zeus/bolt/pull/73
 **Full Changelog**: https://github.com/lara-zeus/bolt/compare/1.1.0...1.1.1
 ## 1.1.0 - 2023-06-24
-
 ### What's Changed
 
 - Add Extensions by @atmonshi in https://github.com/lara-zeus/bolt/pull/71
@@ -1260,7 +1271,7 @@ to
 
 - improvements and fixes in zeus fields by @atmonshi in https://github.com/lara-zeus/bolt/pull/54
 - Chenge: cheange `text` Data type to `string` for TextInput
-- Change: removing MultiSelect field since it's the same as Select with `multiple" option
+- Change: removing MultiSelect field since it's the same as Select with \`multiple" option
 
 If you're in production already, you have to change it in DB by creating a migration or editing it manually
 
