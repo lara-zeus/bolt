@@ -2,6 +2,14 @@
 
 All notable changes to `Bolt` will be documented in this file
 
+## v5.2.6 - 2026-12-28
+
+### What's Changed
+
+* feat: add HasNavigationSort support to BoltPlugin by @atmonshi in https://github.com/lara-zeus/bolt/pull/484
+
+**Full Changelog**: https://github.com/lara-zeus/bolt/compare/v5.2.5...v5.2.6
+
 ## v5.2.5 - 2026-12-26
 
 **Full Changelog**: https://github.com/lara-zeus/bolt/compare/v5.2.4...v5.2.5
@@ -1165,7 +1173,6 @@ and you can remove the fork for `alperenersoy/filament-export`
 ### What's Changed
 - Add Extensions by @atmonshi in https://github.com/lara-zeus/bolt/pull/71
 **Full Changelog**: https://github.com/lara-zeus/bolt/compare/1.0.2...1.1.0
-
 ## 1.0.2 - 2023-06-23
 
 ### What's Changed
