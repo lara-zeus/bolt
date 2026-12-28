@@ -2,8 +2,14 @@
     <div class="max-w-4xl mx-auto px-4">
         <x-filament::section>
             @if(!empty($zeusForm->options['confirmation-message']))
+                @php
+                    $confirmationMessage = $zeusForm->options['confirmation-message'];
+                    $confirmationHtml = is_array($confirmationMessage)
+                        ? \Filament\Forms\Components\RichEditor\RichContentRenderer::make($confirmationMessage)->toHtml()
+                        : (is_string($confirmationMessage) ? str($confirmationMessage)->sanitizeHtml()->toString() : '');
+                @endphp
                 <span class="text-md text-gray-600">
-                    {!! str($zeusForm->options['confirmation-message'])->sanitizeHtml() !!}
+                    {!! $confirmationHtml !!}
                 </span>
             @else
                 <span class="text-md text-gray-600">

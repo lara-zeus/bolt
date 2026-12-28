@@ -2,6 +2,7 @@
 
 namespace LaraZeus\Bolt\Fields\Classes;
 
+use Filament\Forms\Components\RichEditor\RichContentRenderer;
 use LaraZeus\Accordion\Forms\Accordion;
 use LaraZeus\Accordion\Forms\Accordions;
 use LaraZeus\Bolt\Facades\Bolt;
@@ -27,7 +28,14 @@ class RichEditor extends FieldsContract
      */
     public function getResponse(Field $field, FieldResponse $resp): string
     {
-        return str($resp->response ?? '')->sanitizeHtml()->toString();
+        /** @var mixed $response */
+        $response = $resp->response;
+
+        if (is_array($response)) {
+            return RichContentRenderer::make($response)->toHtml();
+        }
+
+        return str(is_string($response) ? $response : '')->sanitizeHtml()->toString();
     }
 
     public static function getOptions(?array $sections = null, ?array $field = null): array
