@@ -37,9 +37,12 @@ class CategoryResource extends BoltResource
 {
     protected static string | BackedEnum | null $navigationIcon = 'tabler-tags-filled';
 
-    protected static ?int $navigationSort = 4;
-
     protected static ?string $recordTitleAttribute = 'name';
+
+    public static function getNavigationSort(): ?int
+    {
+        return BoltPlugin::get()->getNavigationSort(static::class, 4);
+    }
 
     public static function getModel(): string
     {

@@ -60,13 +60,16 @@ class FormResource extends BoltResource
 
     protected static string | BackedEnum | null $navigationIcon = 'tabler-file-description';
 
-    protected static ?int $navigationSort = 1;
-
     protected static ?string $recordTitleAttribute = 'name';
 
     protected static Closure | array | null $boltFormSchema = null;
 
     protected static ?SubNavigationPosition $subNavigationPosition = SubNavigationPosition::Top;
+
+    public static function getNavigationSort(): ?int
+    {
+        return BoltPlugin::get()->getNavigationSort(static::class, 1);
+    }
 
     public static function getModel(): string
     {

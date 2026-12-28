@@ -32,7 +32,7 @@
         "guava/filament-icon-picker": "^5.0",
         "lara-zeus/accordion": "^3.0",
         "lara-zeus/core": "^5.0",
-        "lara-zeus/filament-plugin-tools": "^3.0",
+        "lara-zeus/filament-plugin-tools": "^3.1.2",
         "lara-zeus/list-group": "^3.0",
         "lara-zeus/tabler-icons-enum": "^2.0"
     },
