@@ -11,6 +11,7 @@ use Filament\Forms\Components\Hidden;
 use Filament\Forms\Components\Radio;
 use Filament\Forms\Components\Repeater;
 use Filament\Forms\Components\RichEditor;
+use Filament\Forms\Components\RichEditor\RichContentRenderer;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
@@ -35,6 +36,19 @@ trait Schemata
 {
     use Fields;
     use Sections;
+
+    protected static function dehydrateRichEditorState(mixed $state): mixed
+    {
+        if (is_string($state)) {
+            return filled(trim(strip_tags($state))) ? $state : null;
+        }
+
+        if (is_array($state) && $state !== []) {
+            return filled(trim(RichContentRenderer::make($state)->toText())) ? $state : null;
+        }
+
+        return null;
+    }
 
     protected static function getVisibleFields(array $sections, array $arguments): array
     {
@@ -190,11 +204,11 @@ trait Schemata
                     RichEditor::make('details')
                         ->label(__('zeus-bolt::forms.options.tabs.details.details'))
                         ->belowContent(__('zeus-bolt::forms.options.tabs.details.details_help'))
-                        ->dehydrateStateUsing(fn ($state) => filled(strip_tags($state)) ? $state : null),
+                        ->dehydrateStateUsing(fn ($state) => static::dehydrateRichEditorState($state)),
                     RichEditor::make('options.confirmation-message')
                         ->label(__('zeus-bolt::forms.options.tabs.details.confirmation_message'))
                         ->belowContent(__('zeus-bolt::forms.options.tabs.details.confirmation_message_help'))
-                        ->dehydrateStateUsing(fn ($state) => filled(strip_tags($state)) ? $state : null),
+                        ->dehydrateStateUsing(fn ($state) => static::dehydrateRichEditorState($state)),
                 ]),
 
             Tab::make('display-access-tab')
