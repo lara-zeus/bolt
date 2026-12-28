@@ -2,6 +2,7 @@
 
 namespace LaraZeus\Bolt\Models;
 
+use Filament\Facades\Filament;
 use Filament\Notifications\Notification;
 use Illuminate\Database\Eloquent\Casts\Attribute;
 use Illuminate\Database\Eloquent\Factories\Factory;
@@ -11,6 +12,7 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Database\Eloquent\Relations\HasManyThrough;
 use Illuminate\Database\Eloquent\SoftDeletes;
+use LaraZeus\Bolt\BoltPlugin;
 use LaraZeus\Bolt\Concerns\HasActive;
 use LaraZeus\Bolt\Concerns\HasUpdates;
 use LaraZeus\Bolt\Database\Factories\FormFactory;
@@ -189,7 +191,12 @@ class Form extends Model
     public function getUrl(): string | array
     {
         if ($this->extensions === null) {
-            return route('bolt.form.show', ['slug' => $this->slug]);
+            $panel = Filament::getCurrentPanel();
+            $prefix = ($panel !== null && $panel->hasPlugin('zeus-bolt'))
+                ? BoltPlugin::get()->getRouteNamePrefix()
+                : null;
+
+            return route((is_string($prefix) ? $prefix : '') . 'bolt.form.show', ['slug' => $this->slug]);
         }
 
         return collect(Extensions::init($this, 'getItems', ['form' => $this]))
