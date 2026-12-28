@@ -2,6 +2,14 @@
 
 All notable changes to `Bolt` will be documented in this file
 
+## v5.2.7 - 2026-12-28
+
+### What's Changed
+
+* fix: handle TipTap arrays safely in RichEditor dehydration and rendering by @atmonshi in https://github.com/lara-zeus/bolt/pull/485
+
+**Full Changelog**: https://github.com/lara-zeus/bolt/compare/v5.2.6...v5.2.7
+
 ## v5.2.6 - 2026-12-28
 
 ### What's Changed
@@ -1174,7 +1182,6 @@ and you can remove the fork for `alperenersoy/filament-export`
 - Add Extensions by @atmonshi in https://github.com/lara-zeus/bolt/pull/71
 **Full Changelog**: https://github.com/lara-zeus/bolt/compare/1.0.2...1.1.0
 ## 1.0.2 - 2023-06-23
-
 ### What's Changed
 
 - fix require_login by @atmonshi in https://github.com/lara-zeus/bolt/pull/72
