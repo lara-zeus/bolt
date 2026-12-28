@@ -26,3 +26,8 @@ parameters:
             identifier: class.notFound
         -
             identifier: notIdentical.alwaysTrue
+        -
+            identifier: method.notFound
+            message: '#Call to an undefined method Illuminate\\View\\View::layout\(\)\.#'
+            path: src/Livewire/*.php
+            reportUnmatched: false
