@@ -49,6 +49,12 @@ BoltPlugin::make()
     ])
     
     ->navigationGroupLabel('Bolt')
+
+    ->navigationSort([
+        FormResource::class => 1,
+        CollectionResource::class => 3,
+        CategoryResource::class => 4,
+    ])
     
     ->hideNavigationBadges(resource: LaraZeus\Bolt\Resources::CollectionResource)
     ->showNavigationBadges(resource: LaraZeus\Bolt\Resources::CollectionResource)
@@ -68,6 +74,33 @@ You can customize all Bolt resources icons and sorting by adding the following c
 FormResource::navigationSort(100);
 FormResource::navigationIcon('heroicon-o-home');
 FormResource::navigationGroup('New Name');
+```
+
+### Navigation Sort
+
+Customize the navigation sort order for Bolt resources using `->navigationSort(...)`. It accepts an `int`, an array mapping resource classes to sort values (each value may be an `int`, a `Closure`, or `null`), or a `Closure` that receives the `$resource` class name:
+
+```php
+// Set a single sort value for all Bolt resources
+BoltPlugin::make()
+    ->navigationSort(10);
+
+// Set sort values per resource (defaults: FormResource=1, CollectionResource=3, CategoryResource=4)
+BoltPlugin::make()
+    ->navigationSort([
+        FormResource::class => 1,
+        CollectionResource::class => 3,
+        CategoryResource::class => 4,
+    ]);
+
+// Resolve dynamically with a closure
+BoltPlugin::make()
+    ->navigationSort(fn (?string $resource): ?int => match ($resource) {
+        FormResource::class => 1,
+        CollectionResource::class => 2,
+        CategoryResource::class => 3,
+        default => null,
+    });
 ```
 
 ### Show or Hide Badges

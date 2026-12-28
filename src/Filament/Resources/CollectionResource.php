@@ -25,9 +25,12 @@ class CollectionResource extends BoltResource
 {
     protected static string | BackedEnum | null $navigationIcon = 'tabler-brand-databricks';
 
-    protected static ?int $navigationSort = 3;
-
     protected static ?string $recordTitleAttribute = 'name';
+
+    public static function getNavigationSort(): ?int
+    {
+        return BoltPlugin::get()->getNavigationSort(static::class, 3);
+    }
 
     public static function getModel(): string
     {

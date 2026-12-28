@@ -16,6 +16,7 @@ use LaraZeus\FilamentPluginTools\Concerns\CanStickyActions;
 use LaraZeus\FilamentPluginTools\Concerns\HasEnums;
 use LaraZeus\FilamentPluginTools\Concerns\HasModels;
 use LaraZeus\FilamentPluginTools\Concerns\HasNavigationGroupLabel;
+use LaraZeus\FilamentPluginTools\Concerns\HasNavigationSort;
 use LaraZeus\FilamentPluginTools\Concerns\HasRouteNamePrefix;
 
 final class BoltPlugin implements Plugin
@@ -29,6 +30,7 @@ final class BoltPlugin implements Plugin
     use HasEnums;
     use HasModels;
     use HasNavigationGroupLabel;
+    use HasNavigationSort;
     use HasRouteNamePrefix;
 
     protected Closure | string $navigationGroupLabel = 'Bolt';
