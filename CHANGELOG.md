@@ -2,6 +2,14 @@
 
 All notable changes to `Bolt` will be documented in this file
 
+## v5.2.9 - 2026-12-30
+
+### What's Changed
+
+* fix: avoid double-loading bolt fields in FillForms by @atmonshi in https://github.com/lara-zeus/bolt/pull/487
+
+**Full Changelog**: https://github.com/lara-zeus/bolt/compare/v5.2.8...v5.2.9
+
 ## v5.2.8 - 2026-12-28
 
 ### What's Changed
@@ -1192,7 +1200,6 @@ and you can remove the fork for `alperenersoy/filament-export`
 ## 1.0.2 - 2023-06-23
 ### What's Changed
 - fix require_login by @atmonshi in https://github.com/lara-zeus/bolt/pull/72
-
 **Full Changelog**: https://github.com/lara-zeus/bolt/compare/1.0.1...1.0.2
 
 ## 1.0.1 - 2023-06-19
