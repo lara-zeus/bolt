@@ -71,14 +71,14 @@ class FillForms extends Component implements HasActions, HasForms
         $this->inline = $inline;
 
         $this->zeusForm = config('zeus-bolt.models.Form')::query()
-            ->with(['fields', 'sections.fields'])
+            ->with(['sections.fields'])
             ->where('slug', $slug)
             ->where('is_active', true)
             ->firstOrFail();
 
         $this->extensionData = Extensions::init($this->zeusForm, 'canView', ['extensionSlug' => $extensionSlug, 'extensionData' => $extensionData]) ?? [];
 
-        foreach ($this->zeusForm->fields as $field) {
+        foreach ($this->zeusForm->sections->flatMap->fields as $field) {
             $this->zeusData[$field->id] = '';
         }
 
