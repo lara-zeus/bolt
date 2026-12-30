@@ -176,9 +176,10 @@ class Form extends Model
 
     public function onePerUser(): bool
     {
-        return optional($this->options)['require-login']
+        return auth()->check()
+            && optional($this->options)['require-login']
             && optional($this->options)['one-entry-per-user']
-            && $this->responses()->where('user_id', auth()->user()->id)->exists();
+            && $this->responses()->where('user_id', auth()->id())->exists();
     }
 
     protected function slugUrl(): Attribute
