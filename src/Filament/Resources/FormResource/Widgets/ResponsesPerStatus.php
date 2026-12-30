@@ -50,8 +50,15 @@ class ResponsesPerStatus extends ChartWidget
 
         $form = BoltPlugin::getModel('Form')::query()
             ->with(['responses'])
-            ->where('id', $this->record->id)
+            ->whereKey($this->record->getKey())
             ->first();
+
+        if ($form === null) {
+            return [
+                'datasets' => [],
+                'labels' => [],
+            ];
+        }
 
         foreach ($statuses::cases() as $status) {
             $dataset[] = $form->responses

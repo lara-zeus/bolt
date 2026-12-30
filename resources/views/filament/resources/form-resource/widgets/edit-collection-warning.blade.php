@@ -3,7 +3,7 @@
         <div class="text-center font-semibold">
             {{ __('zeus-bolt::messages.collection_warning_1') }}
             <span class="text-primary-600">
-                {{ \LaraZeus\Bolt\Models\Field::whereJsonContains('options->dataSource', "$record->id")->count() }}
+                {{ $record !== null ? \LaraZeus\Bolt\BoltPlugin::getModel('Field')::whereJsonContains('options->dataSource', (string) $record->getKey())->count() : 0 }}
             </span>
             {{ __('zeus-bolt::messages.collection_warning_2') }}
         </div>
