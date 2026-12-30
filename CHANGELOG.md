@@ -2,6 +2,14 @@
 
 All notable changes to `Bolt` will be documented in this file
 
+## v5.3.0 - 2026-12-30
+
+### What's Changed
+
+* fix: enforce form submission gates in FillForms::store() by @atmonshi in https://github.com/lara-zeus/bolt/pull/490
+
+**Full Changelog**: https://github.com/lara-zeus/bolt/compare/v5.2.11...v5.3.0
+
 ## v5.2.11 - 2026-12-30
 
 ### What's Changed
@@ -1219,7 +1227,6 @@ and you can remove the fork for `alperenersoy/filament-export`
 **Full Changelog**: https://github.com/lara-zeus/bolt/compare/1.0.1...1.0.2
 ## 1.0.1 - 2023-06-19
 ### What's Changed
-
 - fix primary color 🦩 by @atmonshi in https://github.com/lara-zeus/bolt/pull/70
 
 **Full Changelog**: https://github.com/lara-zeus/bolt/compare/1.0.0...1.0.1
