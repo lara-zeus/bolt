@@ -7,6 +7,7 @@ use LaraZeus\Bolt\Filament\Resources\FormResource;
 use LaraZeus\Bolt\Filament\Resources\FormResource\Pages\ViewResponse;
 use LaraZeus\Bolt\Livewire\ShowEntry;
 use LaraZeus\Bolt\Models\Form;
+use LaraZeus\Bolt\Tests\Fixtures\UuidFieldResponse;
 use LaraZeus\Bolt\Tests\Fixtures\UuidResponse;
 use LaraZeus\Bolt\Tests\Models\User;
 use Livewire\Livewire;
@@ -15,10 +16,13 @@ use function Pest\Laravel\actingAs;
 use function Pest\Laravel\get;
 
 beforeEach(function () {
+    Schema::dropIfExists('bolt_uuid_field_responses');
+    Schema::dropIfExists('bolt_uuid_responses');
+
     Schema::create('bolt_uuid_responses', function (Blueprint $table) {
         $table->uuid('id')->primary();
-        $table->foreignId('form_id')->constrained(config('zeus-bolt.table-prefix') . 'forms');
-        $table->foreignId('user_id')->nullable()->constrained('users');
+        $table->unsignedBigInteger('form_id');
+        $table->unsignedBigInteger('user_id')->nullable();
         $table->string('status')->default('NEW');
         $table->text('notes')->nullable();
         $table->integer('extension_item_id')->nullable();
@@ -26,9 +30,29 @@ beforeEach(function () {
         $table->softDeletes();
     });
 
+    Schema::create('bolt_uuid_field_responses', function (Blueprint $table) {
+        $table->id();
+        $table->unsignedBigInteger('form_id');
+        $table->unsignedBigInteger('field_id');
+        $table->uuid('response_id');
+        $table->longText('response')->nullable();
+        $table->integer('grade')->nullable();
+        $table->timestamps();
+        $table->softDeletes();
+    });
+
     config()->set('auth.providers.users.model', User::class);
     config()->set('zeus-bolt.models.Response', UuidResponse::class);
-    BoltPlugin::get()->models(['Response' => UuidResponse::class]);
+    config()->set('zeus-bolt.models.FieldResponse', UuidFieldResponse::class);
+    BoltPlugin::get()->models([
+        'Response' => UuidResponse::class,
+        'FieldResponse' => UuidFieldResponse::class,
+    ]);
+});
+
+afterEach(function () {
+    Schema::dropIfExists('bolt_uuid_field_responses');
+    Schema::dropIfExists('bolt_uuid_responses');
 });
 
 it('accepts uuid response ids in ViewResponse page', function () {
