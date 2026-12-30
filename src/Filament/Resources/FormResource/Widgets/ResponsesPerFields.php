@@ -54,13 +54,20 @@ class ResponsesPerFields extends ChartWidget
 
         $form = BoltPlugin::getModel('Form')::query()
             ->with(['fields', 'fieldsResponses'])
-            ->where('id', $this->record->id)
+            ->whereKey($this->record->getKey())
             ->first();
+
+        if ($form === null) {
+            return [
+                'datasets' => [],
+                'labels' => [],
+            ];
+        }
 
         $fields = $form->fields;
         foreach ($fields as $field) {
             $dataset[] = $form->fieldsResponses
-                ->where('field_id', $field->id)
+                ->where('field_id', $field->getKey())
                 ->count();
         }
 

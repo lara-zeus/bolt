@@ -16,6 +16,14 @@ class ResponsesPerMonth extends ChartWidget
 
     protected ?string $maxHeight = '300px';
 
+    protected ?array $options = [
+        'scales' => [
+            'y' => [
+                'min' => 0,
+            ],
+        ],
+    ];
+
     public ?string $filter = 'per_day';
 
     protected function getType(): string
@@ -39,7 +47,15 @@ class ResponsesPerMonth extends ChartWidget
 
     protected function getData(): array
     {
-        $data = Trend::model(BoltPlugin::getModel('Response'))
+        $query = BoltPlugin::getModel('Response')::query();
+
+        if (isset($this->record)) {
+            $query->where('form_id', $this->record->getKey());
+        } else {
+            $query->whereRaw('1 = 0');
+        }
+
+        $data = Trend::query($query)
             ->between(
                 start: now()->startOfYear(),
                 end: now()->endOfYear(),
