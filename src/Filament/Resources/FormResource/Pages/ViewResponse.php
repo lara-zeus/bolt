@@ -19,7 +19,7 @@ class ViewResponse extends ViewRecord
 {
     public Response $response;
 
-    public int $responseID;
+    public int | string $responseID;
 
     protected string $view = 'zeus::filament.resources.response-resource.pages.show-entry';
 
