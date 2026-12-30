@@ -89,6 +89,16 @@ class FillForms extends Component implements HasActions, HasForms
 
     public function store(): void
     {
+        $this->zeusForm->refresh();
+
+        abort_if(
+            ! $this->zeusForm->is_active
+            || $this->zeusForm->need_login
+            || ! $this->zeusForm->date_available
+            || $this->zeusForm->onePerUser(),
+            403
+        );
+
         $this->validate();
 
         Extensions::init($this->zeusForm, 'preStore', $this->extensionData);
