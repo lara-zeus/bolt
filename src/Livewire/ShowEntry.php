@@ -14,7 +14,7 @@ class ShowEntry extends Component implements HasForms
 
     public Response $response;
 
-    public function mount(int $responseID): void
+    public function mount(int | string $responseID): void
     {
         $this->response = config('zeus-bolt.models.Response')::with('user')
             ->where('user_id', auth()->user()->id)
