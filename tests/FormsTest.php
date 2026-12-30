@@ -1,5 +1,6 @@
 <?php
 
+use Illuminate\Support\Facades\DB;
 use LaraZeus\Bolt\Fields\Classes\TextInput;
 use LaraZeus\Bolt\Filament\Resources\CategoryResource;
 use LaraZeus\Bolt\Filament\Resources\FormResource;
@@ -33,6 +34,32 @@ it('the form can be rendered', function () {
     $form = Form::factory()->create();
     livewire(FillForms::class, ['slug' => $form->slug])
         ->assertFormExists();
+});
+
+it('loads fields only once when mounting FillForms', function () {
+    $form = Form::factory()->create();
+    $section = Section::factory()->create(['form_id' => $form->id]);
+    $field = Field::factory()->create([
+        'section_id' => $section->id,
+        'type' => '\\' . TextInput::class,
+    ]);
+
+    $queries = [];
+    DB::listen(function ($query) use (&$queries): void {
+        $queries[] = $query->sql;
+    });
+
+    livewire(FillForms::class, ['slug' => $form->slug])
+        ->assertFormExists()
+        ->assertSet('zeusData.' . $field->id, '');
+
+    $fieldTable = (new Field)->getTable();
+    $fieldQueries = array_filter(
+        $queries,
+        fn (string $sql): bool => str_contains($sql, $fieldTable),
+    );
+
+    expect($fieldQueries)->toHaveCount(1);
 });
 
 it('see ended form date', function () {
