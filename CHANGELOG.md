@@ -2,6 +2,14 @@
 
 All notable changes to `Bolt` will be documented in this file
 
+## v5.2.11 - 2026-12-30
+
+### What's Changed
+
+* fix: scope form widgets to current form, tenant, and UUID keys by @atmonshi in https://github.com/lara-zeus/bolt/pull/489
+
+**Full Changelog**: https://github.com/lara-zeus/bolt/compare/v5.2.10...v5.2.11
+
 ## v5.2.10 - 2026-12-30
 
 ### What's Changed
@@ -1210,7 +1218,6 @@ and you can remove the fork for `alperenersoy/filament-export`
 - fix require_login by @atmonshi in https://github.com/lara-zeus/bolt/pull/72
 **Full Changelog**: https://github.com/lara-zeus/bolt/compare/1.0.1...1.0.2
 ## 1.0.1 - 2023-06-19
-
 ### What's Changed
 
 - fix primary color 🦩 by @atmonshi in https://github.com/lara-zeus/bolt/pull/70
